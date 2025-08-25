@@ -8,7 +8,7 @@ public class App
 {
     public static void main( String[] args )
     {
-        System.out.println( "Hello Jadala Pranahitha!" );
+        System.out.println( "Hello Srithaja!" );
     }
     public void message()
     {
@@ -20,6 +20,6 @@ public class App
     }
     public void message1()
     {
-    	System.out.println("Printing message : Pranahitha");
+    	System.out.println("Printing message : Srithaja");
     }
 }
